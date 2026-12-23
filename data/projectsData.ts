@@ -8,29 +8,29 @@ interface Project {
 const projectsData: Project[] = [
   {
     title: 'Golfzon - Campaign tool',
-    description: `골프존의 메시지 및 푸시 통합 발송 내부 백오피스. Vite 8 업그레이드 이후 오퍼·대조군·소재 테스트와 대상자 조건 세분화를 반영한 v0.19 발송 체계로 고도화했습니다.`,
+    description: `골프존 캠페인 발송 백오피스. 2026년 3월 구축·7월 라이브 이후 G멤버십 특화, v0.19 오퍼·대조군, 12월 G멤버십 고도화를 반영했습니다.`,
     imgSrc: '/static/images/projects/golfzon-campaign-tool.png',
     href: '/projects/golfzon-campaign-tool',
   },
   {
     title: 'Golfzon - GSTAT',
-    description: `골프존 통계 시스템 리팩토링 프로젝트. 레거시 vue-cli 및 admin-lte 스택을 Vue 3 + Vite 8 + Pinia + PrimeVue로 이관하고, 매트릭스 차트의 일·주·월 집계와 스프레드시트 입력을 구현했습니다.`,
+    description: `GSTAT 통계 백오피스. 2026년 1월 Vue 3 마이그레이션을 시작해 스마트앱 분석·매트릭스 차트를 보강하고 9월 리뉴얼을 라이브했습니다.`,
     imgSrc: '/static/images/projects/golfzon-gstat.png',
     href: '/projects/golfzon-gstat',
   },
   {
     title: 'Golfzon - Plusshop',
-    description: `골프존 앱 플러스샵. 아이템 현장결제·미납금 납부·AI 코스매니저 이벤트를 추가하고 웹뷰를 Vite 7로 이관했습니다. 어드민에는 PG 정산과 멤버십 1회 이용권 미수 관리를 넣었습니다.`,
+    description: `골프존 앱 플러스샵. 홀인원볼 자동결제, G패스·NXP, 아이템 현장결제, 통합결제, 멤버십 1회 이용권 미수, 2026년 11월 Vite 7 이관을 진행했습니다.`,
     href: '/projects/golfzon-plusshop',
   },
   {
     title: 'Golfzon - Benefit Zone',
-    description: `골프존 앱 내 혜택존 리뉴얼. Vite 6 이관 이후 복권 랭킹 챌린지·혜택관 브릿지와 운영 어드민의 이벤트·당첨 관리를 추가했습니다.`,
+    description: `골프존 앱 혜택존. 2025년 11월 스윙만보기, 2026년 2월 메인 개편 라이브, 6월 G패스 패치, 9월 복권 랭킹, 11월 오목·골드복권을 구현했습니다.`,
     href: '/projects/golfzon-benefit-zone',
   },
   {
     title: 'Golfzon - Mobile Coupon',
-    description: `골프존 앱 쿠폰함(이용권) 운영 백오피스. 발행·발송·사용현황·정산과 외부제휴·가맹 매장 제한을 다루고, 쿠폰함 웹뷰에서는 iOS 확인코드 입력이 키보드에 가리지 않도록 맞췄습니다.`,
+    description: `골프존 모바일 쿠폰함·이용권 어드민. 이벤트2·NXP·외부제휴 발행, 8월 수정 기능, iOS 확인코드, 12월 발행 조건 수정 라이브를 반영했습니다.`,
     href: '/projects/golfzon-mobile-coupon',
   },
   {
